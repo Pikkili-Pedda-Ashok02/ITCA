@@ -4,7 +4,7 @@ function toggleMenu() {
     navLinks.classList.toggle("active");
 }
 
-// Close mobile menu after clicking a link
+
 document.querySelectorAll(".nav-links a").forEach(link => {
     link.addEventListener("click", () => {
         document.getElementById("navLinks")
